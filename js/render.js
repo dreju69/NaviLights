@@ -189,11 +189,11 @@
       const r = R - (lone ? 0 : 10) - l._i * step, [p, q] = ARC[l.arc], on = lone || G.lit(l.arc, beta);
       c.beginPath(); c.arc(x, y, r, a(p), a(q)); c.lineWidth = step - 2.5; c.strokeStyle = rgba(NL.COLORS[l.color][1], on ? .95 : .25); c.stroke();
     });
-    c.save(); c.translate(x, y); c.fillStyle = '#7f949c'; c.beginPath(); c.moveTo(0, -17); c.quadraticCurveTo(8, -6, 6, 15); c.lineTo(-6, 15); c.quadraticCurveTo(-8, -6, 0, -17); c.fill(); c.restore();
+    c.save(); c.translate(x, y); c.fillStyle = '#b4c3dc'; c.beginPath(); c.moveTo(0, -17); c.quadraticCurveTo(8, -6, 6, 15); c.lineTo(-6, 15); c.quadraticCurveTo(-8, -6, 0, -17); c.fill(); c.restore();
     if (lone) return;
     const ox = x + Math.cos(a(beta)) * (R + 2), oy = y + Math.sin(a(beta)) * (R + 2);
-    c.setLineDash([3, 4]); c.strokeStyle = 'rgba(232,121,176,.7)'; c.lineWidth = 1; c.beginPath(); c.moveTo(x, y); c.lineTo(ox, oy); c.stroke(); c.setLineDash([]);
-    c.fillStyle = '#e879b0'; c.beginPath(); c.arc(ox, oy, 7, 0, 7); c.fill();
+    c.setLineDash([3, 4]); c.strokeStyle = 'rgba(245,148,196,.8)'; c.lineWidth = 1; c.beginPath(); c.moveTo(x, y); c.lineTo(ox, oy); c.stroke(); c.setLineDash([]);
+    c.fillStyle = '#f594c4'; c.beginPath(); c.arc(ox, oy, 7, 0, 7); c.fill();
   }
 
   function icon(canvas, kinds) {
